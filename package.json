@@ -1,0 +1,16 @@
+{
+    "name": "gqclone",
+    "version": "0.0.1",
+    "description": "deep clone an object done right",
+    "main": "appp.js",
+    "node_version": "18.20.2",
+    "private": false,
+    "devDependencies": {
+        "gqtest": "^0.0.16"
+    },
+    "scripts": {
+        "test": "node --require coffeescript/register test/test.coffee"
+    },
+    "author": "glidev5@gmail.com",
+    "license": "MIT"
+}
